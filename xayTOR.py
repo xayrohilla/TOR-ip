@@ -64,7 +64,7 @@ print('''\033[94m' \n\n
 \n	
 from xay
 ''')
-print("\033[94m http://github.com/xayappz/\n")
+print("\033[94m http://github.com/xayrohilla/\n")
 
 os.system("service tor start")
 
